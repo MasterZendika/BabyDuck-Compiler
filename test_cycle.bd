@@ -1,0 +1,19 @@
+program test_cycle;
+var
+    i, limite : int;
+
+main {
+    i = 0;
+    limite = 3;
+    
+    print("Iniciando ciclo");
+    
+    while (i < limite) do {
+        print("Iteracion:");
+        print(i);
+        i = i + 1;
+    };
+    
+    print("Ciclo terminado");
+}
+end

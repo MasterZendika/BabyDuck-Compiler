@@ -1,0 +1,52 @@
+program ejemplo_completo;
+var
+    numero1 : int;
+    numero2 : int;
+    resultado : int;
+    promedio : float;
+
+void saludar() {
+    print("¡Hola desde Baby_Duck!");
+}
+
+void sumar(a : int, b : int) {
+    var
+        suma : int;
+    {
+        suma = a + b;
+        print("La suma es: ");
+        print(suma);
+    }
+}
+
+main {
+    saludar();
+    
+    numero1 = 15;
+    numero2 = 25;
+    resultado = numero1 + numero2;
+    promedio = resultado / 2.0;
+    
+    print("Primer número: ");
+    print(numero1);
+    print("Segundo número: ");
+    print(numero2);
+    print("Resultado: ");
+    print(resultado);
+    print("Promedio: ");
+    print(promedio);
+    
+    if (resultado > 30) {
+        print("El resultado es mayor que 30");
+        sumar(numero1, numero2);
+    } else {
+        print("El resultado es menor o igual que 30");
+    };
+    
+    while (numero1 < 20) do {
+        numero1 = numero1 + 1;
+        print("Incrementando: ");
+        print(numero1);
+    };
+}
+end

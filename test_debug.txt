@@ -1,0 +1,10 @@
+program test_ultra_simple;
+
+void mostrar(numero : int) {
+    print(numero);
+}
+
+main {
+    mostrar(5);
+}
+end

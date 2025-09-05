@@ -1,0 +1,18 @@
+program test_parametros;
+var
+    resultado : int;
+
+void calcular(numero : int) {
+    print("Numero:");
+    print(numero);
+    resultado = numero * 2;
+    print("Doble:");
+    print(resultado);
+}
+
+main {
+    print("=== PRUEBA PARAMETROS ===");
+    calcular(5);
+    print("=== FIN ===");
+}
+end

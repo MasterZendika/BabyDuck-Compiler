@@ -1,0 +1,11 @@
+program ejemplo_simple;
+var
+    x : int;
+    y : int;
+main {
+    x = 10;
+    y = 20;
+    print(x);
+    print(y);
+}
+end
